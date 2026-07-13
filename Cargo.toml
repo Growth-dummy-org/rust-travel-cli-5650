@@ -1,0 +1,6 @@
+[package]
+name = "rust-travel-cli-5650"
+version = "0.1.5"
+edition = "2021"
+
+[dependencies]
